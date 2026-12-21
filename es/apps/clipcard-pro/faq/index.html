@@ -149,12 +149,14 @@
 
                 <h3>¿Cómo funciona la sincronización con iCloud?</h3>
                 <p>
-                    Si activas la sincronización iCloud, tus datos se guardan en la base de datos privada de
+                    Cuando tu dispositivo tiene la sesión de iCloud iniciada, tus datos se guardan en la base de datos privada de
                     tu propia cuenta de iCloud usando CloudKit de Apple, que es como llegan a tus otros
                     dispositivos Apple. Apple los cifra en tránsito y en reposo, y si activas la Protección de
                     Datos Avanzada en los ajustes de iOS pasan a estar cifrados de extremo a extremo. En
-                    ningún momento hay un servidor de ClipCard de por medio. Puedes desactivar la
-                    sincronización cuando quieras desde la configuración de la app.
+                    ningún momento hay un servidor de ClipCard de por medio. La app no
+                    tiene un interruptor propio: iCloud se gestiona en los ajustes de tu dispositivo. Si ahí lo
+                    desactivas para ClipCard, el sistema puede quitar de ese dispositivo los clips sincronizados,
+                    así que exporta antes un respaldo.
                 </p>
 
                 <h3>¿Puedo organizar mis datos?</h3>
@@ -207,7 +209,7 @@
                 <p>Sí. ClipCard implementa múltiples capas de seguridad:</p>
                 <ul>
                     <li>Todos los datos están cifrados en reposo con iOS Data Protection, con protección completa de archivo, así que la base de datos es ilegible mientras el dispositivo está bloqueado</li>
-                    <li>Se requiere autenticación biométrica (Face ID/Touch ID) o código de acceso para abrir la app</li>
+                    <li>Puedes bloquear la app con Face ID, Touch ID o el código del dispositivo. Se activa en Ajustes</li>
                     <li>La copia que lee el teclado está cifrada con AES-256-GCM</li>
                     <li>Los códigos CVV viven en el Llavero de iOS, solo en ese dispositivo, y nunca se sincronizan</li>
                     <li>La app no hace ninguna petición de red por su cuenta, ninguna</li>
@@ -216,7 +218,7 @@
                 <h3>¿Tienen acceso a mi información?</h3>
                 <p>
                     <strong>No.</strong> No tenemos acceso a tus datos. No podemos leer, descifrar ni recuperar tu información almacenada.
-                    Tus datos se guardan únicamente en tu dispositivo y, si lo activas, en tu cuenta privada de iCloud.
+                    Tus datos se guardan únicamente en tu dispositivo y, si usas iCloud, en tu cuenta privada de iCloud.
                 </p>
 
                 <h3>¿Cómo funciona Face ID/Touch ID?</h3>
@@ -259,8 +261,8 @@
 
                 <h3>¿Puedo usar la app sin iCloud?</h3>
                 <p>
-                    Sí. La sincronización iCloud es opcional. Puedes mantener todos tus datos únicamente en tu dispositivo
-                    desactivando la sincronización en la configuración de la app.
+                    Sí. En un iPhone o un iPad sin sesión de iCloud, o con iCloud desactivado para ClipCard en los
+                    ajustes del dispositivo, tus datos se quedan solo en él.
                 </p>
 
                 <h2>Soporte</h2>

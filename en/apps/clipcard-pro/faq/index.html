@@ -148,11 +148,13 @@
 
                 <h3>How does iCloud sync work?</h3>
                 <p>
-                    If you enable iCloud sync, your data is saved to the private database of your own iCloud
+                    When your device is signed in to iCloud, your data is saved to the private database of your own iCloud
                     account using Apple's CloudKit, which is how it reaches your other Apple devices. Apple
                     encrypts it in transit and at rest, and if you turn on Advanced Data Protection in your
                     iOS settings it becomes end-to-end encrypted. No ClipCard server is involved at any
-                    point. You can disable sync anytime from the app settings.
+                    point. The app has no sync switch of its own: iCloud is managed in your device
+                    settings. If you turn it off for ClipCard there, the system can remove the synced clips from
+                    that device, so export a backup first.
                 </p>
 
                 <h3>Can I organize my data?</h3>
@@ -203,7 +205,7 @@
                 <p>Yes. ClipCard implements multiple layers of security:</p>
                 <ul>
                     <li>All data is encrypted at rest using iOS Data Protection, with complete file protection, so the database is unreadable while the device is locked</li>
-                    <li>Biometric authentication (Face ID/Touch ID) or passcode is required to open the app</li>
+                    <li>You can lock the app with Face ID, Touch ID or the device passcode. You turn it on in Settings</li>
                     <li>The snapshot the keyboard reads is encrypted with AES-256-GCM</li>
                     <li>CVV codes live in the iOS Keychain, on that device only, and never sync</li>
                     <li>The app makes no network requests of its own, at all</li>
@@ -212,7 +214,7 @@
                 <h3>Do you have access to my information?</h3>
                 <p>
                     <strong>No.</strong> We do not have access to your data. We cannot read, decrypt, or recover your stored information.
-                    Your data is stored only on your device and, if enabled, in your private iCloud account.
+                    Your data is stored only on your device and, if you use iCloud, in your private iCloud account.
                 </p>
 
                 <h3>How does Face ID/Touch ID work?</h3>
@@ -254,8 +256,8 @@
 
                 <h3>Can I use the app without iCloud?</h3>
                 <p>
-                    Yes. iCloud sync is optional. You can keep all your data on your device only
-                    by disabling sync in the app settings.
+                    Yes. On an iPhone or iPad that is not signed in to iCloud, or with iCloud turned off for ClipCard
+                    in the device settings, your data stays only on that device.
                 </p>
 
                 <h2>Support</h2>
