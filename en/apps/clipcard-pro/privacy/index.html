@@ -57,29 +57,28 @@
             </header>
 
             <div class="legal-content">
-                <p class="last-updated">Last updated: September 2026</p>
+                <p class="last-updated">Last updated: December 2026</p>
 
                 <h2>Introduction</h2>
                 <p>
                     This Privacy Policy describes how ClipCard: Paste Keyboard ("ClipCard", "we", "our", or "us") handles
-                    information when you use our iOS app and its secure paste keyboard.
+                    information when you use our app on iPhone, iPad and Mac, and its secure paste keyboard on iPhone and iPad.
                 </p>
                 <p>
                     The short version: the app collects nothing. It has no analytics, no crash reporting
-                    service, no advertising identifier, no user account and no server of ours. It contains
-                    no networking code at all, so there is no data to send and nothing for you to opt out of.
+                    service, no advertising identifier, no user account and no server of ours. It contains no networking code of its own: apart from what you choose to send or export yourself, the only thing that leaves your device is the sync with your own iCloud, which Apple's system carries out.
                 </p>
 
                 <h2>Data Storage</h2>
                 <p>
                     ClipCard is designed with privacy as a core principle. Your sensitive data
-                    (card numbers, crypto wallets, recovery phrases, 2FA secrets, phone numbers, URLs and
-                    text) is stored:
+                    (card numbers, bank accounts, tax IDs, identity documents, images, passwords, crypto wallets, recovery phrases, 2FA secrets, phone numbers, emails, addresses, URLs and text) is stored:
                 </p>
                 <ul>
-                    <li><strong>Locally on your device</strong> using iOS Core Data with complete file protection, which makes the database unreadable while the device is locked</li>
-                    <li><strong>In the private database of your own iCloud account</strong>, if you enable iCloud sync</li>
-                    <li><strong>CVV codes, in the iOS Keychain only</strong>, restricted to that single device and never synced</li>
+                    <li><strong>Locally on your iPhone or iPad</strong> using Core Data with complete file protection, which makes the database unreadable while the device is locked</li>
+                        <li><strong>Locally on your Mac</strong>, if you use the Mac app, in ClipCard's private folder. macOS has no equivalent of that file protection: there, FileVault encrypts the data at rest when you have it turned on</li>
+                    <li><strong>In the private database of your own iCloud account</strong>, when the device is signed in to iCloud</li>
+                    <li><strong>CVV codes, in the iOS Keychain only</strong>, restricted to that single device and never synced, so they never reach the Mac</li>
                 </ul>
                 <p>
                     We do not have access to your data. We cannot read, decrypt, or retrieve your stored information.
@@ -91,8 +90,8 @@
                     <li>Your stored cards, wallets, phrases or any other saved data</li>
                     <li>Credit card numbers or financial information</li>
                     <li>Cryptocurrency wallet addresses or recovery phrases</li>
-                    <li>Biometric data (Face ID/Touch ID is processed entirely by iOS)</li>
-                    <li>Images captured by the camera scanner</li>
+                    <li>Biometric data (Face ID/Touch ID is processed entirely by iOS and macOS)</li>
+                    <li>Images captured by the camera, or the photos and PDFs you open or save</li>
                     <li>Usage analytics, feature telemetry or crash reports</li>
                     <li>Device identifiers, advertising identifiers or any profile of you</li>
                 </ul>
@@ -119,44 +118,76 @@
                     <li><strong>It has no network access.</strong> The extension declares Full Access as off, so iOS blocks it from the network entirely. You can confirm this in iOS Settings under General, Keyboard, Keyboards, ClipCard: there is no Full Access switch to turn on</li>
                     <li><strong>It does not use the clipboard.</strong> Text is inserted straight into the field you are typing in, so nothing is left behind for another app to read</li>
                     <li><strong>It is read-only.</strong> It can insert text and nothing else. It cannot create, edit or delete anything in your vault</li>
-                    <li><strong>It only sees what you allow.</strong> It reads an AES-256-GCM encrypted snapshot containing only the clips you switched on, stored in a shared App Group on your device</li>
-                    <li><strong>Suggestions never see your secrets.</strong> The on-device suggestion engine receives only the title and type of a clip. The data structure it is given has no field for the text at all</li>
+                    <li><strong>It only sees what you allow.</strong> It reads an AES-256-GCM encrypted snapshot containing only the clips in your Keyboard list, stored in a shared App Group on your device</li>
+                    <li><strong>It reads the text next to your cursor only to suggest a clip.</strong> That text is compared in memory and discarded: it is never stored, logged or sent. You can turn suggestions off</li>
+                        <li><strong>Suggestions never see your secrets.</strong> The on-device suggestion engine receives only the title and type of a clip. The data structure it is given has no field for the text at all</li>
                     <li><strong>Some data never reaches it.</strong> Recovery phrases, BIP39 passphrases and 2FA secrets are excluded from the keyboard for every user, on both plans</li>
                 </ul>
 
-                <h2>Camera &amp; Scanning</h2>
-                <p>
-                    ClipCard uses your camera to read card numbers with optical character recognition.
-                    Images are processed entirely on-device using Apple's Vision framework, are discarded
-                    immediately afterwards, and are never transmitted, stored or sent to any server. Expiry
-                    dates and CVV codes are not scanned; you type them yourself.
-                </p>
+                <h2>Camera, Photos and Documents</h2>
+                    <p>
+                        ClipCard uses your camera, or a photo or PDF you choose, to read card numbers, IBANs, tax
+                        IDs and similar details with optical character recognition. This happens entirely on-device
+                        using Apple's frameworks, and the image is discarded afterwards. Expiry dates and CVV codes
+                        are not scanned from cards; you type them yourself.
+                    </p>
+
+                    <p>
+                        If you choose to save a photo as an image clip, it is kept in your vault like any other
+                        clip, and it syncs through your own iCloud. ClipCard removes its location and camera details
+                        before saving it. No image is ever sent to a server of ours.
+                    </p>
+
+                    <h2>Sharing with ClipCard and AirDrop</h2>
+                    <p>
+                        When you share a photo, a PDF or some text with ClipCard from another app, it is encrypted
+                        on your device and waits there until you open ClipCard and decide what to do with it.
+                    </p>
+
+                    <p>
+                        When you send a clip by AirDrop, it goes straight from your device to the one you choose,
+                        over the encrypted connection of AirDrop. Recovery phrases, BIP39 passphrases, 2FA secrets,
+                        passwords, images and CVV codes cannot be sent this way.
+                    </p>
+
+                    <h2>ClipCard on the Mac</h2>
+                    <p>
+                        The Mac app reads the vault that iCloud brings to it. In this version it does not create,
+                        edit or delete clips. It is locked with Touch ID or your Mac password.
+                    </p>
+
+                    <ul>
+                        <li><strong>Clipboard.</strong> On the Mac, copying a clip uses the system clipboard, and other apps on that Mac can read it while it is there. ClipCard keeps the copy off your other devices and clears it after the time you choose, 1 minute by default, while the app is running, and when you quit it. If you choose Never, it stays until you copy something else or quit</li>
+                        <li><strong>Accessibility permission, optional.</strong> If you want ClipCard to paste for you, macOS asks you to approve it under Accessibility. It is only used to press ⌘V once after you choose a clip. ClipCard never reads what you type or what is on your screen</li>
+                        <li><strong>Recovery phrases</strong> and BIP39 passphrases are neither shown nor copied on the Mac</li>
+                        <li><strong>Pinned and recent clips</strong> are remembered on that Mac by an identifier, never by their content</li>
+                    </ul>
 
                 <h2>iCloud Sync</h2>
                 <p>
-                    If you enable iCloud sync, your data is stored in the private database of your own iCloud
-                    account through Apple's CloudKit. Apple encrypts it in transit and at rest, and if you
-                    turn on Advanced Data Protection in your iOS settings it becomes end-to-end encrypted, so
+                    When your device is signed in to iCloud, your data is stored in the private database of your own iCloud
+                    account through Apple's CloudKit. Apple encrypts it in transit and at rest, and if you turn on Advanced Data Protection in your iCloud settings it becomes end-to-end encrypted, so
                     not even Apple holds the keys. Your data is handled under Apple's terms and privacy
                     policy while it is in iCloud. We never see it, and there is no server of ours involved at
-                    any point. You can disable iCloud sync at any time in the app settings.
+                    any point. The app has no sync switch of its own: iCloud is managed in your device settings. If you turn it off for ClipCard there, the system can remove the synced clips from that device, so export a backup first.
                 </p>
 
                 <h2>Biometric Authentication</h2>
                 <p>
-                    Face ID and Touch ID are handled entirely by iOS. ClipCard only receives a
+                    Face ID and Touch ID are handled entirely by iOS and macOS. ClipCard only receives a
                     success/failure response. We never access or store your biometric data. Note that the
                     keyboard extension never invokes Face ID, because iOS does not allow a keyboard to do so:
-                    the app authenticates and passes a short-lived encrypted token to the keyboard instead.
+                    instead, when you open the app, and after you authenticate if you turned on its lock,
+                    it passes a short-lived encrypted token to the keyboard.
                 </p>
 
                 <h2>Data Security</h2>
                 <ul>
-                    <li>All data encrypted at rest using iOS Data Protection, with complete file protection</li>
-                    <li>Biometric or passcode required to open the app</li>
+                    <li>On iPhone and iPad, all data encrypted at rest using iOS Data Protection, with complete file protection. On the Mac, by FileVault when it is turned on</li>
+                    <li>App lock with Face ID or Touch ID, which you turn on in Settings on iPhone and iPad. On the Mac the lock is always on, with Touch ID or your password</li>
                     <li>The keyboard's snapshot and the optional password-protected backup both use AES-256-GCM</li>
                     <li>No server-side storage and no transmission of your data by us</li>
-                    <li>Clipboard copies made inside the app are marked local-only and expire automatically</li>
+                    <li>Clipboard copies made inside the app stay on that device and are cleared after the time you choose, 1 minute by default</li>
                 </ul>
 
                 <h2>Purchases</h2>
@@ -169,11 +200,11 @@
                 <h2>Your Rights</h2>
                 <p>You have full control over your data:</p>
                 <ul>
-                    <li>Delete individual items or all data at any time</li>
-                    <li>Export everything to plain JSON, free of charge, on any plan</li>
-                    <li>Disable iCloud sync to keep data only on-device</li>
+                    <li>Delete any clip at any time from the app on your iPhone or iPad. It stops appearing in the app and in the keyboard, and its images and CVV are erased for good. The rest of the clip, including its text, stays marked as deleted on your devices and in your iCloud. To remove it from there too, delete ClipCard's data in your iCloud storage and uninstall the app. That removes your whole vault, so export a backup first</li>
+                    <li>Export your data: everything in a password-protected encrypted backup, free on any plan from version 1.4, or plain JSON, always free, which leaves out recovery phrases, passwords, 2FA secrets and images for safety</li>
+                    <li>Use the app on an iPhone or iPad without iCloud, which keeps the data only on that device</li>
                     <li>Turn the keyboard off, or choose clip by clip what it may see</li>
-                    <li>Uninstall the app to remove all local data</li>
+                    <li>Uninstall the app to remove the data on that device. The copy in your iCloud stays until you delete it in the iCloud storage section of your device settings</li>
                 </ul>
 
                 <h2>Children's Privacy</h2>
