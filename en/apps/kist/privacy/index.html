@@ -61,19 +61,45 @@
             </header>
 
             <div class="legal-content">
-                <p class="last-updated">Last updated: August 2026</p>
+                <p class="last-updated">Last updated: December 2026</p>
 
                 <h2>Introduction</h2>
                 <p>Kist helps you identify antiques and second-hand objects and keep a personal collection. We built Kist to respect your data. This policy explains what we collect and what we do not.</p>
 
                 <h2>Photos you identify</h2>
-                <p>When you ask Kist to identify an object, the photo (or photos) you choose are sent over an encrypted connection to our backend, which forwards them to third-party AI vision providers (currently Anthropic and Google) to identify the object and estimate a value range. Our backend does not store your photos: it processes the request and returns the result. Under the providers' API terms, this image data is used only to produce your result and is not used to train their models.</p>
+                <p>When you ask Kist to identify an object, the photo (or photos) you choose are sent over an encrypted connection to our backend, which forwards them to third-party AI vision providers (currently Anthropic and Google) to identify the object and estimate a value range. Our backend does not store the photos you send for identification: it processes the request and returns the result. Under the providers' API terms, this image data is used only to produce your result and is not used to train their models.</p>
 
                 <h2>Your collection</h2>
-                <p>The objects you save (photos, notes, values) are stored locally on your device. If you enable iCloud, they also sync to your private iCloud account through Apple's CloudKit. That data lives in your Apple account; we cannot read it.</p>
+                <p>The objects you save (photos, notes, values) are stored locally on your device. If you enable iCloud, they also sync to your private iCloud account through Apple's CloudKit. That data lives in your Apple account; we cannot read it. If you use Kist Storage, the photos you move there are kept by us instead, as explained below.</p>
 
                 <h2>Purchases</h2>
-                <p>Subscriptions (Kist Pro) are processed by Apple through the App Store. We never receive your payment details. We only learn whether an active subscription exists so the app can unlock Pro features.</p>
+                <p>Subscriptions (Kist Pro) are processed by Apple through the App Store. We never receive your payment details. We only learn whether an active subscription exists so the app can unlock Pro features. Kist Storage is a separate subscription, also processed by Apple. What we keep about it is explained in the next section.</p>
+
+                <h2>Kist Storage (optional)</h2>
+                <p>Kist Storage is an optional, paid subscription that keeps your collection's photos in our own storage instead of in iCloud. This section only applies if you subscribe to it and turn on "Keep photos in Kist Storage". If you don't, we store none of this.</p>
+
+                <h3>What we store</h3>
+                <p>The photos of your collection that the app moves to Kist Storage. The rest of each item (text, values and the small preview in your list) stays on your device and in iCloud, as described above. Your photos can show personal information, for example a receipt with your name and address. We treat them as personal data linked to you.</p>
+
+                <h3>Where it is stored</h3>
+                <p>In a private storage bucket on Cloudflare R2. Cloudflare acts as our storage provider. The bucket has no public link: photos can only be reached through our backend, which checks your subscription on every request. Cloudflare encrypts the stored data at rest.</p>
+
+                <h3>No end-to-end encryption</h3>
+                <p>Kist Storage does not use end-to-end encryption. Our backend can technically access the photos stored there. No AI model reads them. A photo only reaches an AI provider if you explicitly ask Kist to analyze it, as described in "Photos you identify".</p>
+
+                <h3>How it is linked to you</h3>
+                <p>Kist Storage does not ask for your name or email. Your photos are filed under a code made from your Kist Support Code (shown in Settings) with a one-way function (a SHA-256 hash). The Support Code itself is never saved with your photos or in our database. To prove that a request is yours, the app sends the signed record of your Kist Storage subscription that Apple gives it.</p>
+
+                <h3>What else we keep</h3>
+                <p>To check your subscription and know when it ends, our database keeps the hashed code, your Kist Storage plan and its capacity, the date your subscription ends, the App Store transaction ID of your subscription and when we first saw it, and the size, upload date and a checksum of each photo. We never receive your payment details.</p>
+                <p>Before deleting anything because a subscription ended, our backend asks Apple (through the App Store Server API) for the status of your Kist Storage subscription, using that transaction ID. If Apple does not confirm that the subscription ended, nothing is deleted.</p>
+
+                <h3>How long we keep it</h3>
+                <p>While your subscription is active. If it ends, you can still download your photos for 90 days, but not add new ones. During those 90 days you can bring your photos back to iCloud or export them. The app shows the deletion date and reminds you when the subscription ends, 30 days before deletion and 7 days before. After those 90 days, once Apple confirms that the subscription ended, we delete your photos from Kist Storage. If you subscribe again in time, nothing is deleted.</p>
+
+                <h3>How to delete it</h3>
+                <p>In Settings, open Kist Storage and tap "Delete everything in Kist Storage". This deletes all your photos stored there at once. When you delete a photo or an item, or bring your photos back to iCloud with "Bring my photos back", the app deletes the copy in Kist Storage after a 30-day wait (counted from when iCloud has your photo, if you are bringing it back). Deleting the app does not delete your photos in Kist Storage.</p>
+                <p>Deleting your photos also deletes the record of each photo. It does not delete the subscription details listed above (the hashed code, plan, end date and App Store transaction ID).</p>
 
                 <h2>Anonymous usage statistics</h2>
                 <p>To understand which features are useful, Kist collects anonymous usage events (for example, "an identification was completed" or "a collection was exported") through TelemetryDeck, a privacy-focused analytics service. These events never include your photos, the contents of your collection, or anything that identifies you personally. The device identifier is anonymized (hashed) on your device before anything is sent, and it is not used for tracking. You can turn this off at any time in Settings, under "Share anonymous usage data".</p>
@@ -82,10 +108,10 @@
                 <p>If the app crashes, a technical report (the error trace, device model, iOS version and app version) is sent to Sentry so we can find and fix the problem. Crash reports are diagnostic only: they contain no photos and no collection data, and they are not linked to your identity or used for tracking.</p>
 
                 <h2>What we do not do</h2>
-                <p>No ads. No advertising SDKs and no cross-app tracking. We do not sell your data. We do not build advertising profiles. The only third-party services involved are the ones described above: AI identification, Apple, anonymous statistics and crash reports.</p>
+                <p>No ads. No advertising SDKs and no cross-app tracking. We do not sell your data. We do not build advertising profiles. The only third-party services involved are the ones described above: AI identification, Apple, anonymous statistics, crash reports and, if you use Kist Storage, Cloudflare.</p>
 
                 <h2>Data retention and deletion</h2>
-                <p>You control your data: delete any object in the app, and delete the app to remove its local data from your device. Manage or delete iCloud data through your Apple account settings.</p>
+                <p>You control your data: delete any object in the app, and delete the app to remove its local data from your device. Manage or delete iCloud data through your Apple account settings. For photos in Kist Storage, see "Kist Storage (optional)" above.</p>
 
                 <h2>Children's privacy</h2>
                 <p>Kist is not directed to children and is not intended for use by anyone under 13.</p>
