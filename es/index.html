@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary Meta Tags -->
-    <title>Wilder López Elias, Senior iOS Engineer</title>
-    <meta name="title" content="Wilder López Elias, Senior iOS Engineer">
-    <meta name="description" content="Senior iOS Engineer. Apps nativas de Apple construidas de principio a fin desde 2019: SwiftUI, StoreKit, CloudKit y medios en tiempo real. Kist y ClipCard en el App Store. Desde Novi Sad, Serbia.">
+    <title>Wilder López Elias, Software Engineer</title>
+    <meta name="title" content="Wilder López Elias, Software Engineer">
+    <meta name="description" content="Ingeniero de software y fundador de Always Blue IT Solutions. Productos construidos de principio a fin desde 2019: apps nativas de Apple, backend, infraestructura y seguridad. Kist, ClipCard y NonGrata Dashboard en el App Store.">
     <meta name="author" content="Wilder Lopez Elias">
     <meta name="robots" content="index, follow">
 
@@ -22,8 +22,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://wilderlopezelias.com/es/">
-    <meta property="og:title" content="Wilder López Elias, Senior iOS Engineer">
-    <meta property="og:description" content="Apps nativas de Apple, construidas de principio a fin desde 2019. Kist y ClipCard en el App Store.">
+    <meta property="og:title" content="Wilder López Elias, Software Engineer">
+    <meta property="og:description" content="Apps nativas de Apple, construidas de principio a fin desde 2019. Kist, ClipCard y NonGrata Dashboard en el App Store.">
     <meta property="og:image" content="https://wilderlopezelias.com/assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -33,8 +33,8 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://wilderlopezelias.com/es/">
-    <meta name="twitter:title" content="Wilder López Elias, Senior iOS Engineer">
-    <meta name="twitter:description" content="Apps nativas de Apple, construidas de principio a fin desde 2019. Kist y ClipCard en el App Store.">
+    <meta name="twitter:title" content="Wilder López Elias, Software Engineer">
+    <meta name="twitter:description" content="Apps nativas de Apple, construidas de principio a fin desde 2019. Kist, ClipCard y NonGrata Dashboard en el App Store.">
     <meta name="twitter:image" content="https://wilderlopezelias.com/assets/og-image.png">
     <meta name="twitter:creator" content="@wilderlopez_dev">
     <meta name="twitter:site" content="@wilderlopez_dev">
@@ -59,8 +59,13 @@
         "name": "Wilder Lopez Elias",
         "url": "https://wilderlopezelias.com",
         "image": "https://wilderlopezelias.com/assets/og-image.png",
-        "jobTitle": "Senior iOS Engineer",
-        "description": "Senior iOS Engineer. Apps nativas de Apple construidas de principio a fin desde 2019",
+        "jobTitle": "Software Engineer",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Always Blue IT Solutions",
+            "sameAs": "https://www.linkedin.com/company/always-blue-its/"
+        },
+        "description": "Software Engineer. Apps nativas de Apple construidas de principio a fin desde 2019",
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "Novi Sad",
@@ -103,21 +108,15 @@
         <section class="hero">
             <div class="container">
                 <div class="hero-copy rise">
-                    <p class="hero-eyebrow">iOS · watchOS · macOS</p>
+                    <p class="hero-eyebrow">iOS · iPadOS · macOS</p>
                     <h1 class="hero-title">Wilder López</h1>
-                    <p class="hero-role">Senior iOS Engineer</p>
+                    <p class="hero-role">Ingeniero de software, fundador de Always Blue IT Solutions</p>
                     <p class="hero-line">Apps nativas de Apple, construidas de principio a fin.</p>
                     <p class="hero-description">
-                        Construyo software nativo para las plataformas de Apple de principio a fin:
-                        arquitectura, SwiftUI, la integración con el backend, la revisión de App Store,
-                        la analítica y el paywall. Empecé en Cuba con la app de mensajería nacional del
-                        país, trabajé en apps de consumo a gran escala para Grupo Salinas en México y hoy,
-                        desde Novi Sad, trabajo en apps de vídeo en tiempo real y VoIP para una empresa de
-                        seguridad italiana, lidero iOS en una app de citas para una startup de EE. UU. y
-                        publico mis propios productos en el App Store.
+                        Construyo productos de software de principio a fin: apps nativas de Apple, el backend y la infraestructura que hay detrás, la seguridad, la analítica, la revisión de App Store y el paywall. Empecé en Cuba con la app de mensajería nacional del país, trabajé en apps de consumo a gran escala para Grupo Salinas en México y pasé cuatro años con apps de vídeo en tiempo real y VoIP para Anteklab, en Italia. Hoy dirijo Always Blue IT Solutions desde Novi Sad: lidero iOS en una app de citas para un cliente de EE. UU. y publico mis propios productos en el App Store.
                     </p>
                     <ul class="hero-pills">
-                        <li class="pill"><span class="pill-dot" aria-hidden="true"></span>2 apps en el App Store</li>
+                        <li class="pill"><span class="pill-dot" aria-hidden="true"></span>3 apps en el App Store</li>
                         <li class="pill">Novi Sad, Serbia</li>
                         <li class="pill">Publicando desde 2019</li>
                     </ul>
@@ -135,9 +134,9 @@
 <pre><code><span class="ln">1</span><span><span class="c">// Si no se siente nativo, no está terminado.</span></span>
 <span class="ln">2</span><span></span>
 <span class="ln">3</span><span><span class="k">struct</span> <span class="t">Wilder</span>: <span class="p">Engineer</span> {</span>
-<span class="ln">4</span><span>    <span class="k">let</span> ships: [<span class="p">Platform</span>] = [<span class="e">.iOS</span>, <span class="e">.watchOS</span>, <span class="e">.macOS</span>]</span>
-<span class="ln">5</span><span>    <span class="k">let</span> live = [<span class="s">"Kist"</span>, <span class="s">"ClipCard"</span>]</span>
-<span class="ln">6</span><span>    <span class="k">var</span> next = <span class="s">"Ranket"</span>  <span class="c">// pádel, en tu muñeca</span></span>
+<span class="ln">4</span><span>    <span class="k">let</span> ships: [<span class="p">Platform</span>] = [<span class="e">.iOS</span>, <span class="e">.iPadOS</span>, <span class="e">.macOS</span>]</span>
+<span class="ln">5</span><span>    <span class="k">let</span> live = [<span class="s">"Kist"</span>, <span class="s">"ClipCard"</span>, <span class="s">"NonGrata"</span>]</span>
+<span class="ln">6</span><span>    <span class="k">let</span> openSource = [<span class="s">"NonGrata"</span>, <span class="s">"replyback"</span>]</span>
 <span class="ln">7</span><span>    <span class="k">let</span> since = <span class="n">2019</span></span>
 <span class="ln">8</span><span>}</span></code></pre>
                 </figure>
@@ -160,8 +159,7 @@
                             <p>
                                 Haz una foto de una antigüedad y obtén un rango de valor honesto con un medidor
                                 de confianza, nunca una cifra de falsa precisión. Tu colección se queda en tu
-                                dispositivo y se sincroniza con tu propio iCloud. Sin anuncios y sin pruebas
-                                que empiezan a cobrar sin avisar.
+                                dispositivo y se sincroniza con tu propio iCloud. Sin anuncios, y las cinco primeras identificaciones son gratis, sin pedir tarjeta.
                             </p>
                             <p class="product-stack">SwiftUI · SwiftData + CloudKit · App Attest · Cloudflare Workers · modelos de visión por niveles</p>
                             <div class="product-links">
@@ -177,21 +175,35 @@
                             <h3 class="product-title"><a href="/es/apps/clipcard-pro/">ClipCard: Teclado de Pegar</a></h3>
                             <p class="product-kind">Teclado seguro de pegado y bóveda</p>
                             <p>
-                                Un teclado seguro de iOS que pega tu IBAN, NIF, números de tarjeta, wallets
-                                cripto y frases de recuperación dentro de cualquier app. No puede conectarse a
-                                internet, nada sale de tus dispositivos y los clips ilimitados son gratis. La
+                                Un teclado seguro para iPhone y iPad que pega tu IBAN, NIF, números de tarjeta y direcciones de wallets cripto dentro de cualquier app. No puede conectarse a internet, tu bóveda solo se sincroniza por tu propio iCloud, y los clips ilimitados y el respaldo cifrado son gratis. La
                                 reconstrucción de ClipCard, la primera app que publiqué, en Cuba en 2021.
                             </p>
-                            <p class="product-stack">SwiftUI · StoreKit 2 · Core Data + CloudKit · CryptoKit · App Intents · Extensión de teclado · Vision OCR · macOS nativo</p>
+                            <p class="product-stack">SwiftUI · StoreKit 2 · Core Data + CloudKit · CryptoKit · App Intents · Extensión de teclado  · Vision OCR</p>
                             <div class="product-links">
                                 <a href="/es/apps/clipcard-pro/">Ficha del producto</a>
                                 <a href="https://apps.apple.com/app/id6757620270" target="_blank" rel="noopener">App Store</a>
                             </div>
                         </div>
                     </article>
+
+                    <article class="product-card">
+                        <a href="https://apps.apple.com/us/app/nongrata-dashboard/id6835879998" target="_blank" rel="noopener"><img src="/assets/icons/nongrata.webp" alt="Icono de la app NonGrata Dashboard" class="product-icon" width="72" height="72"></a>
+                        <div class="product-body">
+                            <h3 class="product-title"><a href="https://github.com/WilderLopez/nongrata" target="_blank" rel="noopener">NonGrata</a></h3>
+                            <p class="product-kind">Bloqueo de dispositivos y cuentas para apps</p>
+                            <p>
+                                Cuando alguien abusa de tu app, NonGrata lo mantiene fuera, aunque la reinstale, abra otra cuenta o borre el iPhone. Los SDK para iOS y Android, el Worker de Cloudflare y la herramienta de terminal son de código abierto. NonGrata Dashboard, gratis en el App Store para iPhone, iPad y Mac, es la app para bloquear y desbloquear.
+                            </p>
+                            <p class="product-stack">Swift 6 · Kotlin · DeviceCheck · Secure Enclave · Cloudflare Workers + D1</p>
+                            <div class="product-links">
+                                <a href="https://github.com/WilderLopez/nongrata" target="_blank" rel="noopener">Código fuente</a>
+                                <a href="https://apps.apple.com/us/app/nongrata-dashboard/id6835879998" target="_blank" rel="noopener">App Store</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
 
-                <p class="product-next"><strong>Lo siguiente:</strong> Ranket, un registro de rendimiento de pádel y tenis con el Apple Watch en el centro.</p>
+                <p class="product-next"><strong>También de código abierto:</strong> <a href="https://github.com/WilderLopez/replyback" class="text-link" target="_blank" rel="noopener">replyback</a>, un SDK de Swift, un Worker de Cloudflare y una herramienta de terminal para responder, dentro de tu app, a los comentarios que tus usuarios envían por Sentry.</p>
             </div>
         </section>
 
@@ -204,14 +216,14 @@
 
                 <div class="work-grid">
                     <article class="work-item">
-                        <h3>Anteklab <span>· Italia</span></h3>
-                        <p>Videovigilancia en tiempo real (AylookPro) y telefonía VoIP (AbilisPhone) en iPhone.</p>
-                        <p class="product-stack">GStreamer · WebRTC · RxSwift · UIKit · GitLab CI</p>
+                        <h3>Conexxxion <span>· cliente de EE. UU., desde 2024</span></h3>
+                        <p>Tech Lead de iOS en una app de citas: chat en tiempo real por WebSocket, red resiliente con reintentos y refresco de token, analítica de producto. También lideré su equipo multidisciplinar de 7 personas entre iOS, Android, backend y QA.</p>
+                        <p class="product-stack">Swift · WebSocket · REST · Amplitude</p>
                     </article>
                     <article class="work-item">
-                        <h3>Conexxxion <span>· EE. UU.</span></h3>
-                        <p>Tech Lead de iOS en una app de citas: chat en tiempo real por WebSocket, red resiliente con reintentos y refresco de token, analítica de producto.</p>
-                        <p class="product-stack">Swift · WebSocket · REST · Amplitude</p>
+                        <h3>Anteklab <span>· Italia, 2022 a 2026</span></h3>
+                        <p>Cuatro años a cargo de la entrega iOS de AylookPro, videovigilancia en tiempo real, y AbilisPhone, telefonía VoIP.</p>
+                        <p class="product-stack">GStreamer · WebRTC · RxSwift · UIKit · GitLab CI</p>
                     </article>
                     <article class="work-item">
                         <h3>Antes</h3>

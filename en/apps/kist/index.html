@@ -49,16 +49,18 @@
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "Kist: Antique Identifier",
+      "name": "Kist: Antique ID & Collection",
       "applicationCategory": "ReferenceApplication",
       "operatingSystem": "iOS 18.0 or later",
       "url": "https://wilderlopezelias.com/en/apps/kist/",
       "downloadUrl": "https://apps.apple.com/us/app/kist-antique-identifier/id6792853183",
-      "softwareVersion": "1.0",
+      "softwareVersion": "1.5.2",
       "author": { "@type": "Person", "name": "Wilder Lopez", "url": "https://wilderlopezelias.com/en/" },
       "offers": [
         { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Five identifications free, no credit card required" },
-        { "@type": "Offer", "price": "29.99", "priceCurrency": "USD", "description": "Kist Pro, unlimited identifications, annual" }
+        { "@type": "Offer", "price": "39.99", "priceCurrency": "USD", "description": "Kist Pro, annual, 1,500 identifications a month" },
+        { "@type": "Offer", "price": "4.99", "priceCurrency": "USD", "description": "Kist Pro, monthly, 1,500 identifications a month" },
+        { "@type": "Offer", "price": "4.99", "priceCurrency": "USD", "description": "Pack of 100 identifications, one-time purchase, never expires" }
       ]
     }
     </script>
@@ -71,7 +73,12 @@
         {
           "@type": "Question",
           "name": "Is Kist free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, for the first five identifications, and no credit card is asked for them. After that, Pro unlocks unlimited identifications. Everything else in the app is free forever." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, for the first five identifications, and no credit card is asked for them. After that you can buy a pack, which never expires, or subscribe to Kist Pro, which gives you 1,500 identifications a month, up to 300 a day. Your collection, the CSV and PDF export and the Home Screen widget are free either way." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Kist Pro have a free trial?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, 7 days for new subscribers. The app tells you how long it lasts and exactly what you will be charged when it ends, before you subscribe. If you do not cancel at least 24 hours before the end, it becomes a paid subscription." }
         },
         {
           "@type": "Question",
@@ -138,7 +145,7 @@
                         <h1>Kist</h1>
                         <p class="tagline">The honest antique identifier</p>
                         <span class="platform-badge">iOS 18+</span>
-                        <span class="app-status live">Version 1.0</span>
+                        <span class="app-status live">Version 1.5.2</span>
                         <div class="app-links">
                             <!-- Badge oficial de Apple, descargado de developer.apple.com y servido "as is".
                                  No se recolorea, no se traduce, no se anima. Alto en pantalla 48 px (minimo 40). -->
@@ -237,7 +244,11 @@
                     <li><strong>Value as a range</strong> - Always a range with confidence, never a fake-precise number</li>
                     <li><strong>A real native collection</strong> - Save, edit, search and organize your objects</li>
                     <li><strong>iCloud sync</strong> - Your collection across your devices, privately</li>
-                    <li><strong>Export CSV / PDF</strong> - Your data is yours, take it anywhere</li>
+                    <li><strong>Up to 100 photos at once</strong> - Kist groups them into pieces, reads your catalog labels and identifies them one by one</li>
+<li><strong>Your own catalog numbers</strong> - Searchable, with the next one suggested</li>
+<li><strong>Import and second opinion</strong> - Bring in a CSV or add pieces by hand, and see the AI's reading next to your details, never on top</li>
+<li><strong>Professional appraisals</strong> - Record one next to the AI estimate, with its date and appraiser</li>
+<li><strong>Export CSV / PDF, or the full archive</strong> - Every field and every photo, named by catalog number. Your data is yours, take it anywhere</li>
                     <li><strong>Home Screen widget</strong> - Your collection's estimated value at a glance</li>
                     <li><strong>Flip verdict</strong> - Type what they are asking and Kist does the resale math for you</li>
                     <li><strong>Honest pricing</strong> - Five identifications free, no card, no ads, no dark patterns</li>
@@ -246,23 +257,19 @@
                 <section class="split-section mt-lg">
                     <div class="split-text">
                         <h2 class="mb-md">Pricing, in plain words</h2>
-                        <p><strong>Free:</strong> five identifications, no credit card, no ads.</p>
-                        <p><strong>Pro:</strong> unlimited identifications, and nothing else. Your collection, the CSV and PDF export and the Home Screen widget are free whether you pay or not. $29.99 a year or $4.99 a month in the US; the App Store shows the price for your region. Cancel is a visible link on the paywall itself.</p>
-                    </div>
-                    <div class="split-media">
-                        <img class="device-shot"
-                             src="/assets/apps/kist/kist-pricing-720.webp"
-                             srcset="/assets/apps/kist/kist-pricing-720.webp 720w, /assets/apps/kist/kist-pricing-1080.webp 1080w"
-                             sizes="(max-width: 700px) 80vw, 280px"
-                             width="1350" height="2760" loading="lazy" decoding="async"
-                             alt="The Kist paywall showing the free tier, the yearly price and a visible cancel link">
+                        <p><strong>Free:</strong> five identifications, no credit card, no ads. Your collection, the CSV and PDF export and the Home Screen widget are free whether you pay or not.</p>
+<p><strong>Pro:</strong> 1,500 identifications a month, up to 300 a day. $39.99 a year or $4.99 a month in the US, with a 7 day free trial for new subscribers. The app tells you what you will be charged before the trial starts, and you can cancel anytime.</p>
+<p><strong>Packs:</strong> from 100 identifications for $4.99 to 10,000 for $159.99, paid once. They never expire and you do not need Pro to use them. The App Store shows the price for your region.</p>
                     </div>
                 </section>
 
                 <h2 class="mb-md mt-lg">Questions</h2>
                 <div class="faq-list">
                     <h3>Is Kist free?</h3>
-                    <p>Yes, for the first five identifications, and no credit card is asked for them. After that, Pro unlocks unlimited identifications. Everything else in the app is free forever.</p>
+<p>Yes, for the first five identifications, and no credit card is asked for them. After that you can buy a pack, which never expires, or subscribe to Kist Pro, which gives you 1,500 identifications a month, up to 300 a day. Your collection, the CSV and PDF export and the Home Screen widget are free either way.</p>
+
+<h3>Does Kist Pro have a free trial?</h3>
+<p>Yes, 7 days for new subscribers. The app tells you how long it lasts and exactly what you will be charged when it ends, before you subscribe. If you do not cancel at least 24 hours before the end, it becomes a paid subscription.</p>
 
                     <h3>Do I need an account?</h3>
                     <p>No. Kist opens straight into your collection. There is no sign up and no login.</p>
@@ -292,6 +299,78 @@
                          para no enseñar un error el dia del lanzamiento. Cuando el
                          endpoint del panel este verificado, se puede volver al fetch.  -->
                     <div class="changelog-content">
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.5.2</span>
+        <span class="changelog-date">Dec 14, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Catalog tags with more than one prefix: a batch reads every prefix you already use and splits the photos into the right pieces.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.5.1</span>
+        <span class="changelog-date">Dec 12, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>New packs of 5,000 and 10,000 identifications.</li>
+        <li>A clearer store: switch between packs and Kist Pro at the top.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.5</span>
+        <span class="changelog-date">Dec 10, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Add up to 100 photos at once. Kist groups them into pieces, reads your catalog labels and identifies them one by one.</li>
+        <li>Catalog numbers you choose, searchable, with the next one suggested.</li>
+        <li>Record a professional appraisal next to the AI estimate, with its date and appraiser.</li>
+        <li>Export the full archive: one sheet with every field, and every photo named by catalog number.</li>
+        <li>Identification packs for everyone. They never expire and you do not need Kist Pro.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.4</span>
+        <span class="changelog-date">Oct 23, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Import your collection from a CSV, or add pieces by hand.</li>
+        <li>Ask the AI for a second opinion that sits next to your details, never on top.</li>
+        <li>Export exactly the pieces you pick.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.3</span>
+        <span class="changelog-date">Sep 18, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Kist Pro starts with a 7 day free trial.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.2</span>
+        <span class="changelog-date">Sep 16, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Share the story behind a piece.</li>
+        <li>Thumbs up or down on any estimate, to help calibrate the next ones.</li>
+    </ul>
+</div>
+<div class="changelog-entry">
+    <div class="changelog-header">
+        <span class="changelog-version">1.1</span>
+        <span class="changelog-date">Sep 8, 2026</span>
+    </div>
+    <ul class="changelog-bullets">
+        <li>Kist tells you when an object is not worth appraising, and those checks do not spend your free identifications.</li>
+        <li>More places to compare: Catawiki, Invaluable, Ruby Lane, Vinted, Mercari and Poshmark, on top of eBay, 1stDibs and Chairish.</li>
+    </ul>
+</div>
                         <div class="changelog-entry">
                             <div class="changelog-header">
                                 <span class="changelog-version">1.0</span>
